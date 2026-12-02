@@ -44,7 +44,7 @@
 
 /* native clear marker replaced by a text one */
 
-.search-tools input[type=search]::-webkit-search-cancel-button {
+.search-tools .search-input::-webkit-search-cancel-button {
 	display: none;
 
 	-webkit-appearance: none;

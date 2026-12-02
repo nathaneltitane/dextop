@@ -21,7 +21,7 @@
 
 /* one terminal dot */
 
-.terminal-bar i {
+.terminal-bar-dot {
 	width: 10px;
 	height: 10px;
 	border-radius: 50% 50% 50% 50%;

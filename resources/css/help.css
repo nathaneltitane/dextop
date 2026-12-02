@@ -26,13 +26,13 @@
 
 /* help entry title */
 
-.help-item b {
+.help-item-title {
 	display: block;
 }
 
 /* help entry text */
 
-.help-item p {
+.help-item-text {
 	margin: 5px 0px 0px 0px;
 }
 

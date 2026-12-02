@@ -18,7 +18,7 @@
 
 /* swatch color */
 
-.swatch span {
+.swatch-color {
 	display: block;
 	height: 35px;
 	border-radius: 10px 10px 10px 10px;
@@ -27,7 +27,7 @@
 
 /* swatch name */
 
-.swatch b {
+.swatch-name {
 	display: block;
 }
 

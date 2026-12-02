@@ -5,7 +5,7 @@
 		left: 0px;
 	}
 
-	.section .gallery:not(.one, .scroll):has(> figure ~ figure) {
+	.section .gallery:not(.one, .scroll):has(> .gallery-figure ~ .gallery-figure) {
 		display: flex;
 		flex-wrap: nowrap;
 		align-items: flex-start;
@@ -18,11 +18,11 @@
 		scrollbar-width: none;
 	}
 
-	.section .gallery:not(.one, .scroll):has(> figure ~ figure)::-webkit-scrollbar {
+	.section .gallery:not(.one, .scroll):has(> .gallery-figure ~ .gallery-figure)::-webkit-scrollbar {
 		display: none;
 	}
 
-	.section .gallery:not(.one, .scroll):has(> figure ~ figure) > figure {
+	.section .gallery:not(.one, .scroll):has(> .gallery-figure ~ .gallery-figure) > .gallery-figure {
 		flex: none;
 		width: 82%;
 		scroll-snap-align: center;
@@ -32,21 +32,21 @@
 		display: none;
 	}
 
-	.section .gallery.scroll .shot img {
+	.section .gallery.scroll .shot .shot-image {
 		height: min(260px, calc(var(--height-image, 260) * 1px));
 	}
 
-	.section .gallery.natural:has(> figure ~ figure) > figure {
+	.section .gallery.natural:has(> .gallery-figure ~ .gallery-figure) > .gallery-figure {
 		width: calc(var(--width-image, 300) * 1px);
 		max-width: 82%;
 	}
 
-	.section .gallery.cube:has(> figure ~ figure) {
+	.section .gallery.cube:has(> .gallery-figure ~ .gallery-figure) {
 		justify-content: center;
 		overflow-x: visible;
 	}
 
-	.section .gallery.cube:has(> figure ~ figure) > figure {
+	.section .gallery.cube:has(> .gallery-figure ~ .gallery-figure) > .gallery-figure {
 		width: auto;
 	}
 }
@@ -99,7 +99,7 @@
 		width: calc(100% - 30px);
 	}
 
-	.section .gallery:not(.one, .scroll):has(> figure ~ figure) {
+	.section .gallery:not(.one, .scroll):has(> .gallery-figure ~ .gallery-figure) {
 		margin: 25px -15px 25px -15px;
 		padding: 0px 15px 10px 15px;
 		scroll-padding: 0px 15px 0px 15px;
@@ -116,7 +116,7 @@
 		transition: none !important;
 	}
 
-	html {
+	.page {
 		scroll-behavior: auto;
 	}
 }

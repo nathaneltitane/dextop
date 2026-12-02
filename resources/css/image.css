@@ -1,12 +1,16 @@
 /* figures */
 
-figure {
+:where(
+	.gallery-figure,
+	.section-figure,
+	.video-figure
+) {
 	margin: 0px 0px 0px 0px;
 }
 
 /* full width figure */
 
-figure.wide {
+.wide {
 	margin: 25px 0px 25px 0px;
 }
 
@@ -27,14 +31,14 @@ figure.wide {
 
 /* frameless picture */
 
-figure.plain .shot {
+.plain .shot {
 	background: transparent;
 	border-radius: 5px 5px 5px 5px;
 }
 
 /* picture never past its size */
 
-.shot img {
+.shot .shot-image {
 	border-radius: 5px 5px 5px 5px;
 	display: block;
 	width: 100%;
@@ -47,25 +51,25 @@ figure.plain .shot {
 
 /* picture zoom on hover */
 
-.shot:hover img {
+.shot:hover .shot-image {
 	transform: scale(1.01);
 }
 
 /* video figure */
 
-figure.video {
+.video {
 	margin: 25px 0px 25px 0px;
 }
 
 /* video inside a gallery */
 
-.gallery figure.video {
+.gallery .video {
 	margin: 0px 0px 0px 0px;
 }
 
 /* video player */
 
-figure.video video {
+.video .video-player {
 	display: block;
 	width: 100%;
 	height: auto;
@@ -77,20 +81,24 @@ figure.video video {
 
 /* video zoom on hover */
 
-figure.video video:hover {
+.video .video-player:hover {
 	transform: scale(1.01);
 }
 
 /* viewer hides the other media */
 
-#viewer img[hidden],
-#viewer video[hidden] {
+#viewer .viewer-image[hidden],
+#viewer .viewer-video[hidden] {
 	display: none;
 }
 
 /* picture caption */
 
-figcaption {
+:where(
+	.gallery-caption,
+	.section-caption,
+	.video-caption
+) {
 	padding: 5px 5px 0px 5px;
 	font-size: 10px;
 	text-align: center;
@@ -140,12 +148,12 @@ figcaption {
 	--columns: 6;
 }
 
-.gallery.one > figure,
-.gallery.two > figure,
-.gallery.three > figure,
-.gallery.four > figure,
-.gallery.five > figure,
-.gallery.six > figure {
+.gallery.one > .gallery-figure,
+.gallery.two > .gallery-figure,
+.gallery.three > .gallery-figure,
+.gallery.four > .gallery-figure,
+.gallery.five > .gallery-figure,
+.gallery.six > .gallery-figure {
 	flex: 1 1 calc((100% - (var(--columns) - 1) * 20px) / var(--columns) - 1px);
 	min-width: 0px;
 }
@@ -158,7 +166,7 @@ figcaption {
 
 /* tall pictures cropped from top */
 
-.gallery.tall .shot img {
+.gallery.tall .shot .shot-image {
 	aspect-ratio: 960 / 1100;
 	object-fit: cover;
 	object-position: top;
@@ -167,12 +175,12 @@ figcaption {
 /* leftover keeps landscape crop */
 
 @media (min-width: 801px) {
-	.gallery.tall.two > figure:last-child:nth-child(2n + 1) .shot img,
-	.gallery.tall.three > figure:last-child:nth-child(3n + 1) .shot img,
-	.gallery.tall.four > figure:last-child:nth-child(4n + 1) .shot img,
-	.gallery.tall.five > figure:last-child:nth-child(5n + 1) .shot img,
-	.gallery.tall.six > figure:last-child:nth-child(6n + 1) .shot img,
-	.gallery.tall.one .shot img {
+	.gallery.tall.two > .gallery-figure:last-child:nth-child(2n + 1) .shot .shot-image,
+	.gallery.tall.three > .gallery-figure:last-child:nth-child(3n + 1) .shot .shot-image,
+	.gallery.tall.four > .gallery-figure:last-child:nth-child(4n + 1) .shot .shot-image,
+	.gallery.tall.five > .gallery-figure:last-child:nth-child(5n + 1) .shot .shot-image,
+	.gallery.tall.six > .gallery-figure:last-child:nth-child(6n + 1) .shot .shot-image,
+	.gallery.tall.one .shot .shot-image {
 		aspect-ratio: 960 / 569;
 	}
 }
@@ -188,7 +196,7 @@ figcaption {
 
 /* rows scale evenly to the column */
 
-.gallery.natural figure {
+.gallery.natural .gallery-figure {
 	flex: var(--width-image, 1) 1 0px;
 	min-width: 0px;
 	max-width: calc(var(--width-image, 600) * 1px);
@@ -211,7 +219,7 @@ figcaption {
 
 /* natural gallery picture */
 
-.gallery.natural .shot img {
+.gallery.natural .shot .shot-image {
 	width: 100%;
 }
 
@@ -228,7 +236,7 @@ figcaption {
 
 /* strip pictures keep size */
 
-.gallery.scroll > figure {
+.gallery.scroll > .gallery-figure {
 	flex: none;
 }
 
@@ -241,7 +249,7 @@ figcaption {
 
 /* strips never grow past their size */
 
-.gallery.scroll .shot img {
+.gallery.scroll .shot .shot-image {
 	width: auto;
 	height: min(400px, calc(var(--height-image, 400) * 1px));
 }
@@ -267,7 +275,7 @@ figcaption {
 
 /* cube gallery picture */
 
-.gallery.cube .shot img {
+.gallery.cube .shot .shot-image {
 	width: auto;
 }
 

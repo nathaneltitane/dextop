@@ -11,13 +11,15 @@
 
 /* copyright lines */
 
-.copyright p {
+.copyright-paragraph,
+.authorship-paragraph {
 	margin: 0px 0px 10px 0px;
 }
 
 /* last copyright line */
 
-.copyright p:last-child {
+.copyright-paragraph:last-child,
+.authorship-paragraph:last-child {
 	margin: 0px 0px 0px 0px;
 }
 
@@ -36,7 +38,7 @@
 
 /* copyright avatar */
 
-.copyright .avatar img {
+.copyright .avatar-image {
 	display: block;
 	width: 65px;
 	height: 65px;

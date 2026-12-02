@@ -20,7 +20,7 @@
 
 /* backdrop text block */
 
-.backdrop pre {
+.backdrop-art {
 	margin: 0px 0px 0px 0px;
 	padding: 0px 0px 0px 0px;
 	background: none;
@@ -59,13 +59,13 @@
 
 /* landing title */
 
-.landing-head h1 {
+.landing-title {
 	font-size: clamp(20px, 4vw, 40px);
 }
 
 /* landing subtitle */
 
-.landing-head p {
+.landing-subtitle {
 	margin: 5px 0px 0px 0px;
 }
 
@@ -118,14 +118,14 @@
 
 /* landing introduction */
 
-.landing-foot p {
+.landing-introduction {
 	max-width: 520px;
 	margin: 0px 0px 15px auto;
 }
 
 /* landing tagline size */
 
-.landing-foot h2 {
+.landing-tagline {
 	font-size: clamp(20px, 3.3vw, 30px);
 	white-space: nowrap;
 }

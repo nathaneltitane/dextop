@@ -27,7 +27,7 @@
 
 /* command name */
 
-.command-head h3 {
+.command-title {
 	margin: 0px 0px 0px 0px;
 	font-size: 15px;
 }
@@ -41,13 +41,13 @@
 
 /* command description */
 
-.command p {
+.command-paragraph {
 	margin: 5px 0px 0px 0px;
 }
 
 /* command example */
 
-.command pre {
+.command-example {
 	margin: 10px 0px 10px 0px;
 	padding: 10px 15px 10px 15px;
 	border-radius: 10px 10px 10px 10px;
@@ -66,7 +66,7 @@
 
 /* option name */
 
-.option code {
+.option-code {
 	color: #f5f6f7;
 	font-weight: bold;
 }
@@ -80,7 +80,7 @@
 
 /* option description */
 
-.option p {
+.option-paragraph {
 	margin: 5px 0px 0px 0px;
 }
 
@@ -104,7 +104,7 @@
 
 /* one option value */
 
-.values li {
+.value-item {
 	background: #2f343f;
 	border-radius: 10px 10px 10px 10px;
 	padding: 5px 10px 5px 10px;
@@ -148,7 +148,7 @@
 
 /* value note */
 
-.value i {
+.value-note {
 	color: #7c818c;
 	font-style: normal;
 }
@@ -168,7 +168,7 @@
 
 /* command list */
 
-.command ul {
+.command-items {
 	margin: 5px 0px 0px 0px;
 	padding: 0px 0px 0px 20px;
 }
@@ -181,8 +181,8 @@
 
 /* command table cells */
 
-.command th,
-.command td {
+.command .table-heading,
+.command .table-cell {
 	padding: 5px 10px 5px 10px;
 	font-size: 10px;
 }

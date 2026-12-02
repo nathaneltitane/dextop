@@ -13,7 +13,12 @@
 
 /* code block scrollbar inset */
 
-pre::-webkit-scrollbar-track:vertical {
+:where(
+	.code-block,
+	.terminal,
+	.diagram,
+	.command-example
+)::-webkit-scrollbar-track:vertical {
 	margin: 20px 0px 20px 0px;
 }
 

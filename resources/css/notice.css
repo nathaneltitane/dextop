@@ -1,6 +1,8 @@
 /* notices */
 
-details {
+:where(
+	.notice
+) {
 	background: #383c4a;
 	border-radius: 15px 15px 15px 15px;
 	padding: 10px 15px 10px 15px;
@@ -9,7 +11,9 @@ details {
 
 /* folding list title */
 
-summary {
+:where(
+	.notice-date
+) {
 	color: #f5f6f7;
 	font-weight: bold;
 	cursor: pointer;
@@ -17,20 +21,20 @@ summary {
 
 /* folding list items */
 
-details ul {
+.notice-list {
 	margin: 10px 0px 5px 0px;
 	padding: 0px 0px 0px 20px;
 }
 
 /* one folding item */
 
-details li {
+.notice-item {
 	margin: 0px 0px 5px 0px;
 }
 
 /* folding item code */
 
-details code {
+.notice-code {
 	color: #f5f6f7;
 	font-weight: bold;
 	overflow-wrap: anywhere;

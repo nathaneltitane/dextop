@@ -7,7 +7,7 @@
 
 /* smooth page scrolling */
 
-html {
+.page {
 	scroll-behavior: smooth;
 	scroll-padding-top: 20px;
 	scrollbar-width: none;
@@ -15,13 +15,13 @@ html {
 
 /* page scrollbar hidden */
 
-html::-webkit-scrollbar {
+.page::-webkit-scrollbar {
 	display: none;
 }
 
 /* page colors and spacing */
 
-body {
+.page-body {
 	background: #2f343f;
 	color: #a7b0b7;
 	margin: 0px 0px 0px 0px;
@@ -33,37 +33,88 @@ body {
 
 /* bright headings and bold */
 
-h1,
-h2,
-h3,
-b,
-strong {
+:where(
+	.landing-title,
+	.landing-tagline,
+	.section-title,
+	.section-subtitle,
+	.help-group,
+	.command-title,
+	.help-item-title,
+	.point-strong,
+	.step-strong,
+	.table-strong,
+	.swatch-name
+) {
 	color: #f5f6f7;
 }
 
 /* tight heading lines */
 
-h1,
-h2,
-h3 {
+:where(
+	.landing-title,
+	.landing-tagline,
+	.tagline,
+	.section-title,
+	.section-subtitle,
+	.help-group,
+	.command-title
+) {
 	margin: 0px 0px 0px 0px;
 	line-height: 1.2;
 }
 
 /* link color */
 
-a {
+:where(
+	.button,
+	.avatar,
+	.navigation-button,
+	.more-link,
+	.authorship-link,
+	.section-link,
+	.lead-link,
+	.point-link,
+	.step-link,
+	.notice-link,
+	.table-link,
+	.copyright-link
+) {
 	color: #5294e2;
 }
 
 /* link hover */
 
-a:hover {
+:where(
+	.button,
+	.avatar,
+	.navigation-button,
+	.more-link,
+	.authorship-link,
+	.section-link,
+	.lead-link,
+	.point-link,
+	.step-link,
+	.notice-link,
+	.table-link,
+	.copyright-link
+):hover {
 	font-weight: bold;
 }
 
 /* inline code */
 
-code {
+:where(
+	.section-code,
+	.lead-code,
+	.point-code,
+	.step-code,
+	.table-code,
+	.notice-code,
+	.more-code,
+	.option-code,
+	.code-block-code,
+	.command-example-code
+) {
 	color: #f5f6f7;
 }

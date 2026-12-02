@@ -8,7 +8,7 @@
 
 /* card size and colours */
 
-body {
+.page-body {
 	width: var(--width-card);
 	height: var(--height-card);
 	background: var(--color-background);
@@ -36,7 +36,7 @@ body {
 
 /* ascii art text */
 
-.backdrop pre {
+.backdrop-art {
 	font-size: 15px;
 	line-height: 1.2;
 	color: var(--color-text);
@@ -52,7 +52,7 @@ body {
 
 /* card title */
 
-h1 {
+.card-title {
 	color: var(--color-heading);
 	font-size: 55px;
 	line-height: 1.1;
@@ -60,7 +60,7 @@ h1 {
 
 /* card subtitle */
 
-.head p {
+.card-subtitle {
 	font-size: 20px;
 	margin-top: 5px;
 }
@@ -87,7 +87,7 @@ h1 {
 
 /* card tagline */
 
-.foot h2 {
+.card-tagline {
 	color: var(--color-heading);
 	font-size: 35px;
 	letter-spacing: .3em;
@@ -96,7 +96,7 @@ h1 {
 
 /* card domain */
 
-.foot p {
+.card-domain {
 	font-size: 20px;
 	margin-top: 10px;
 }
