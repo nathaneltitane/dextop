@@ -103,8 +103,6 @@
 	gap: 10px;
 	max-height: calc(4 * 30px + 3 * 10px);
 	overflow-y: auto;
-	scrollbar-gutter: stable;
-	padding-right: 10px;
 	margin: 10px 0px 0px 0px;
 }
 
