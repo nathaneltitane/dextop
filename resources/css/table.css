@@ -43,6 +43,12 @@
 	min-width: 160px;
 }
 
+/* the first column names the row and stays on one line */
+
+.table.wrap .table-cell:first-child {
+	white-space: nowrap;
+}
+
 /* package name pill */
 
 .package {
