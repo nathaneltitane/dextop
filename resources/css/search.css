@@ -16,6 +16,12 @@
 	padding: 10px 0px 10px 0px;
 }
 
+/* trim line once results scroll under the search tools, as thick as the section rule */
+
+.search-tools.trimmed {
+	box-shadow: 0px 2px 0px 0px #4b5162;
+}
+
 /* search field */
 
 #search {

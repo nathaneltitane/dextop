@@ -1583,6 +1583,35 @@ bash dextop -u shell</code></pre>
 
 		</script>
 
+		<!-- search trim line -->
+
+		<script class="script-trim">
+			// trim line under each search tools block once its results scroll beneath it
+
+			const tolerance_trim = 1 ;
+			const pairs_trim = [ ...document.querySelectorAll ( '.search-tools' ) ].map ( ( tools ) => [ tools, tools.nextElementSibling ] ) ;
+
+			function trim_update ( ) {
+
+				pairs_trim.forEach ( ( [ tools, list ] ) => {
+
+					const bottom_tools = tools.getBoundingClientRect ( ).bottom ;
+					const box_list = list.getBoundingClientRect ( ) ;
+
+					tools.classList.toggle ( 'trimmed', box_list.top < bottom_tools - tolerance_trim && box_list.bottom > bottom_tools ) ;
+
+				} ) ;
+
+			}
+
+			window.addEventListener ( 'scroll', trim_update, { passive : true } ) ;
+			window.addEventListener ( 'resize', trim_update ) ;
+			document.addEventListener ( 'input', trim_update ) ;
+			document.addEventListener ( 'click', trim_update ) ;
+
+			trim_update ( ) ;
+		</script>
+
 	</body>
 
 </html>
