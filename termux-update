@@ -72,7 +72,7 @@ frobulator.script
 
 # version ──────────────────────────────────────────────────────────────────────
 
-version="2026-10-22"
+version="2026-12-10"
 
 # usage ────────────────────────────────────────────────────────────────────────
 
@@ -100,7 +100,7 @@ do
 			echo
 			echo -e "-h, --help      Show [h]elp and usage information."
 			echo
-			echo -e "'${script}'     [ Version // ${version} ]"
+			echo -e "'${script}'     [ Version${marker_spc}${marker_hnt}${marker_spc}${version} ]"
 			echo
 
 			exit
@@ -257,7 +257,7 @@ then
 
 		if [ "${version_installed}" != "${version_archive}" ]
 		then
-			frobulator.wrn "Package update available" "[ ${package} // ${version_release} ]"
+			frobulator.wrn "Package update available" "[ ${package}${marker_spc}${marker_hnt}${marker_spc}${version_release} ]"
 
 			# request update permission
 
@@ -268,7 +268,7 @@ then
 			if [[ "${reply}" = [yY]         ]] ||
                [[ "${reply}" = [yY][eE][sS] ]]
 			then
-				frobulator.inf "Dowloading update" "[ ${package} // ${version_release} ]"
+				frobulator.inf "Dowloading update" "[ ${package}${marker_spc}${marker_hnt}${marker_spc}${version_release} ]"
 
 				# download
 
@@ -293,7 +293,7 @@ then
 		else
 			if [ "${version_installed}" == "${version_archive}" ]
 			then
-				frobulator.scs "Package version is up to date" "[ ${package} // ${version_archive} ]"
+				frobulator.scs "Package version is up to date" "[ ${package}${marker_spc}${marker_hnt}${marker_spc}${version_archive} ]"
 
 				frobulator.fwd "Continuing${marker_elp}"
 			fi

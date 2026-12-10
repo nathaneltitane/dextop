@@ -49,7 +49,7 @@
 					"description": "Dextop turns a modern Android device into a complete Linux based workstation in minutes: Termux, a Debian, Ubuntu or Fedora container, an XFCE or i3 desktop on Termux:X11 with VirGL acceleration.",
 					"applicationCategory": "UtilitiesApplication",
 					"operatingSystem": "Android",
-					"softwareVersion": "2026-10-23",
+					"softwareVersion": "2026-12-10",
 					"license": "https://www.gnu.org/licenses/gpl-3.0.html",
 					"downloadUrl": "https://github.com/nathaneltitane/dextop",
 					"image": "https://dextop.app/resources/social/social.png",
@@ -630,7 +630,7 @@ bash dextop -u shell</code></pre>
 			<div id="command-list" class="command-list">
 				<article class="command" id="command-dextop" data-group="Setup">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">dextop</h3><span class="command-meta"><a class="section-link" href="#setup">Setup</a> // 2026-10-23</span></div>
+						<div class="command-head"><h3 class="command-title">dextop</h3><span class="command-meta"><a class="section-link" href="#setup">Setup</a> // 2026-12-10</span></div>
 						<p class="command-paragraph">The deployment script: sets up Termux, the container and the desktop, and updates, backs up, restores and purges the whole setup.</p>
 						<pre class="command-example"><code class="command-example-code">dextop -c | -e [Environment] | -t | -n | -l | -i | -a | -d | -b | -r [Backup] | -u [Update] [Name] | -p | -h [OPTION]</code></pre>
 					</div>
@@ -706,7 +706,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-termux-packages" data-group="Termux">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">termux-packages</h3><span class="command-meta">Termux // 2026-10-22</span></div>
+						<div class="command-head"><h3 class="command-title">termux-packages</h3><span class="command-meta">Termux // 2026-12-10</span></div>
 						<p class="command-paragraph">Refreshes the Termux repositories and installs the Termux packages for the chosen desktop.</p>
 						<pre class="command-example"><code class="command-example-code">termux-packages -h</code></pre>
 					</div>
@@ -719,7 +719,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-termux-update" data-group="Termux">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">termux-update</h3><span class="command-meta">Termux // 2026-10-22</span></div>
+						<div class="command-head"><h3 class="command-title">termux-update</h3><span class="command-meta">Termux // 2026-12-10</span></div>
 						<p class="command-paragraph">Compares the installed Termux application with its latest release and offers to download and <a class="section-link" href="#install">install</a> the update.</p>
 						<pre class="command-example"><code class="command-example-code">termux-update -f | -g | [OPTION]</code></pre>
 					</div>
@@ -742,7 +742,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-termux-storage" data-group="Termux">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">termux-storage</h3><span class="command-meta">Termux // 2026-10-22</span></div>
+						<div class="command-head"><h3 class="command-title">termux-storage</h3><span class="command-meta">Termux // 2026-12-10</span></div>
 						<p class="command-paragraph">Asks for the storage permission, links the labelled internal and external media under ${PREFIX}/media and unifies the home directories.</p>
 						<pre class="command-example"><code class="command-example-code">termux-storage -c | -e [Environment] | -t | -n | -b | -u [Update Type] [Utility Name] | [OPTION]</code></pre>
 					</div>
@@ -760,7 +760,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-termux-addons" data-group="Termux">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">termux-addons</h3><span class="command-meta">Termux // 2026-10-22</span></div>
+						<div class="command-head"><h3 class="command-title">termux-addons</h3><span class="command-meta">Termux // 2026-12-10</span></div>
 						<p class="command-paragraph">Downloads and installs the Termux companion applications, all of them or one by name.</p>
 						<pre class="command-example"><code class="command-example-code">termux-addons -s [Selection Type] [Addon Name] | [OPTION]</code></pre>
 					</div>
@@ -779,7 +779,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-termux-system" data-group="Termux">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">termux-system</h3><span class="command-meta">Termux // 2026-10-23</span></div>
+						<div class="command-head"><h3 class="command-title">termux-system</h3><span class="command-meta">Termux // 2026-12-10</span></div>
 						<p class="command-paragraph">Prepares the container environment from Termux: the PATH, Android groups, hostname, hosts, nameserver and libc preload.</p>
 						<pre class="command-example"><code class="command-example-code">termux-system -h</code></pre>
 					</div>
@@ -792,7 +792,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-container-image" data-group="Container">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">container-image</h3><span class="command-meta">Container // 2026-10-23</span></div>
+						<div class="command-head"><h3 class="command-title">container-image</h3><span class="command-meta">Container // 2026-12-10</span></div>
 						<p class="command-paragraph">Lists the supported images, checks the processor architecture, downloads and extracts the image and validates the system.</p>
 						<pre class="command-example"><code class="command-example-code">container-image -i [Distribution Name] [Distribution Version] | -s [Selection] | [OPTION]</code></pre>
 					</div>
@@ -815,7 +815,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-container-initialization" data-group="Container">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">container-initialization</h3><span class="command-meta">Container // 2026-10-23</span></div>
+						<div class="command-head"><h3 class="command-title">container-initialization</h3><span class="command-meta">Container // 2026-12-10</span></div>
 						<p class="command-paragraph">Runs the first package and repository update inside the container and sets up its locale.</p>
 						<pre class="command-example"><code class="command-example-code">container-initialization -h</code></pre>
 					</div>
@@ -828,7 +828,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-container-expansion" data-group="Container">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">container-expansion</h3><span class="command-meta">Container // 2026-10-22</span></div>
+						<div class="command-head"><h3 class="command-title">container-expansion</h3><span class="command-meta">Container // 2026-12-10</span></div>
 						<p class="command-paragraph">Expands a minimized base image to a full system with unminimize when the image has it.</p>
 						<pre class="command-example"><code class="command-example-code">container-expansion -h</code></pre>
 					</div>
@@ -841,7 +841,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-container-packages" data-group="Container">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">container-packages</h3><span class="command-meta">Container // 2026-10-23</span></div>
+						<div class="command-head"><h3 class="command-title">container-packages</h3><span class="command-meta">Container // 2026-12-10</span></div>
 						<p class="command-paragraph">Installs the container packages for the chosen desktop under their distribution names and removes ibus, snap and xterm.</p>
 						<pre class="command-example"><code class="command-example-code">container-packages -h</code></pre>
 					</div>
@@ -854,7 +854,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-container-user" data-group="Container">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">container-user</h3><span class="command-meta">Container // 2026-10-23</span></div>
+						<div class="command-head"><h3 class="command-title">container-user</h3><span class="command-meta">Container // 2026-12-10</span></div>
 						<p class="command-paragraph">Creates the container user with a home directory and sudo rights, sets passwords and the container hostname.</p>
 						<pre class="command-example"><code class="command-example-code">container-user [OPTION]</code></pre>
 					</div>
@@ -887,7 +887,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-container-settings" data-group="Container">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">container-settings</h3><span class="command-meta">Container // 2026-10-22</span></div>
+						<div class="command-head"><h3 class="command-title">container-settings</h3><span class="command-meta">Container // 2026-12-10</span></div>
 						<p class="command-paragraph">Applies the Dextop look to the XFCE panel, session and terminal and restarts the affected modules.</p>
 						<pre class="command-example"><code class="command-example-code">container-settings -h</code></pre>
 					</div>
@@ -900,7 +900,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-container-session" data-group="Session">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">container-session</h3><span class="command-meta">Session // 2026-10-23</span></div>
+						<div class="command-head"><h3 class="command-title">container-session</h3><span class="command-meta">Session // 2026-12-10</span></div>
 						<p class="command-paragraph">Starts and stops desktop <a class="section-link" href="#sessions">sessions</a> on Termux:X11 or VNC, for any container directory and user.</p>
 						<pre class="command-example"><code class="command-example-code">container-session -o [Display Server] | -x | -l | -u [User Name] | -d [Directory] | -f [Application] | [OPTION]</code></pre>
 					</div>
@@ -950,7 +950,7 @@ bash dextop -u shell</code></pre>
 
 				<article class="command" id="command-dextop-additions" data-group="Additions">
 					<div class="command-body">
-						<div class="command-head"><h3 class="command-title">dextop-additions</h3><span class="command-meta">Additions // 2026-10-04</span></div>
+						<div class="command-head"><h3 class="command-title">dextop-additions</h3><span class="command-meta">Additions // 2026-12-10</span></div>
 						<p class="command-paragraph">Opens native Android applications for desktop activities, actions and mimetypes through the Activity Manager.</p>
 						<pre class="command-example"><code class="command-example-code">dextop-additions -a [Activity] | -c [Action] | -n [Handle] | [OPTION]</code></pre>
 					</div>
@@ -1067,7 +1067,7 @@ bash dextop -u shell</code></pre>
 			<p class="copyright-paragraph">Linux is a registered trademark of Linus Torvalds. Android is a trademark of Google LLC. Neither sponsors, authorizes or endorses this project.</p>
 			<div class="authorship">
 				<a class="avatar" href="https://nathaneltitane.com" aria-label="N Λ T H Λ N E L"><img class="avatar-image" src="resources/avatar/avatar-bird.png" alt="" width="64" height="64"></a>
-				<p class="authorship-paragraph">Version // 2026-10-23<br class="authorship-break">2026 - <a class="authorship-link" href="https://github.com/nathaneltitane">N Λ T H Λ N E L</a> - <a class="authorship-link" href="https://www.linkedin.com/in/nathaneltitane">LinkedIn</a> - <a class="authorship-link" href="https://github.com/nathaneltitane/dextop/issues">Submit bug reports or feature requests</a></p>
+				<p class="authorship-paragraph">Version // 2026-12-10<br class="authorship-break">2026 - <a class="authorship-link" href="https://github.com/nathaneltitane">N Λ T H Λ N E L</a> - <a class="authorship-link" href="https://www.linkedin.com/in/nathaneltitane">LinkedIn</a> - <a class="authorship-link" href="https://github.com/nathaneltitane/dextop/issues">Submit bug reports or feature requests</a></p>
 			</div>
 		</div>
 

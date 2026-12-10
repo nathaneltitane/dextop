@@ -72,7 +72,7 @@ frobulator.script
 
 # version ──────────────────────────────────────────────────────────────────────
 
-version="2026-10-23"
+version="2026-12-10"
 
 # usage ────────────────────────────────────────────────────────────────────────
 
@@ -150,7 +150,7 @@ do
 			echo
 			echo -e "-h, --help         Show [h]elp and usage information."
 			echo
-			echo -e "'${script}'        [ Version // ${version} ]"
+			echo -e "'${script}'        [ Version${marker_spc}${marker_hnt}${marker_spc}${version} ]"
 			echo
 
 			exit
@@ -305,7 +305,7 @@ container_parse () {
 		name_distribution="${name_distribution}"
 		version_distribution="${version_distribution}"
 
-		frobulator.inf "Single container found" "[ ${name_distribution} // ${version_distribution} ]"
+		frobulator.inf "Single container found" "[ ${name_distribution}${marker_spc}${marker_hnt}${marker_spc}${version_distribution} ]"
 
 		frobulator.fwd "Proceeding${marker_elp}"
 	fi

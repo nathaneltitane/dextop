@@ -72,7 +72,7 @@ frobulator.script
 
 # version ──────────────────────────────────────────────────────────────────────
 
-version="2026-10-23"
+version="2026-12-10"
 
 # usage ────────────────────────────────────────────────────────────────────────
 
@@ -207,7 +207,7 @@ do
 			echo
 			echo -e "-h, --help           Show [h]elp and usage information."
 			echo
-			echo -e "'${script}'          [ Version // ${version} ]"
+			echo -e "'${script}'          [ Version${marker_spc}${marker_hnt}${marker_spc}${version} ]"
 			echo
 
 			exit
@@ -1087,7 +1087,7 @@ then
 
 	intent_shell
 
-	frobulator.cpt "Complete" "[ Initialize // Dextop ]"
+	frobulator.cpt "Complete" "[ Initialize${marker_spc}${marker_hnt}${marker_spc}Dextop ]"
 
 	exit
 fi
@@ -1120,7 +1120,7 @@ then
 
 	intent_backup
 
-	frobulator.cpt "Complete" "[ Backup // Dextop ]"
+	frobulator.cpt "Complete" "[ Backup${marker_spc}${marker_hnt}${marker_spc}Dextop ]"
 
 	exit
 fi
@@ -1131,7 +1131,7 @@ then
 
 	intent_restore || exit 1
 
-	frobulator.cpt "Complete" "[ Restore // Dextop ]"
+	frobulator.cpt "Complete" "[ Restore${marker_spc}${marker_hnt}${marker_spc}Dextop ]"
 
 	exit
 fi
@@ -1160,7 +1160,7 @@ then
 
 		"${HOME}"/.local/bin/termux-update
 
-		frobulator.cpt "Complete" "[ Update // ${option_update} ]"
+		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 	fi
 
 	if [[ "${option_update}" = [dD][eE][xX][tT][oO][pP] ]]
@@ -1171,7 +1171,7 @@ then
 
 		intent_dextop
 
-		frobulator.cpt "Complete" "[ Update // ${option_update} ]"
+		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 	fi
 
 	if [[ "${option_update}" = [aA][dD][dD][iI][tT][iI][oO][nN][sS] ]]
@@ -1182,7 +1182,7 @@ then
 
 		intent_additions
 
-		frobulator.cpt "Complete" "[ Update // ${option_update} ]"
+		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 	fi
 
 	if [[ "${option_update}" = [bB][aA][cK][gG][rR][oO][uU][nN][dD] ]]
@@ -1194,7 +1194,7 @@ then
 
 		intent_shell
 
-		frobulator.cpt "Complete" "[ Update // ${option_update} ]"
+		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 	fi
 
 	if [[ "${option_update}" = [iI][nN][tT][eE][rR][fF][aA][cC][eE] ]]
@@ -1206,7 +1206,7 @@ then
 
 		intent_interface
 
-		frobulator.cpt "Complete" "[ Update // ${option_update} ]"
+		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 	fi
 
 	if [[ "${option_update}" = [pP][rR][eE][fF][eE][rR][eE][nN][cC][eE][sS] ]]
@@ -1218,7 +1218,7 @@ then
 
 		intent_preferences
 
-		frobulator.cpt "Complete" "[ Update // ${option_update} ]"
+		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 	fi
 
 	if [[ "${option_update}" = [sS][hH][eE][lL][lL] ]]
@@ -1230,7 +1230,7 @@ then
 
 		intent_shell
 
-		frobulator.cpt "Complete" "[ Update // ${option_update} ]"
+		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 	fi
 
 	if [[ "${option_update}" = [tT][eE][rR][mM][uU][xX] ]]
@@ -1241,7 +1241,7 @@ then
 
 		"${HOME}"/.local/bin/termux-update
 
-		frobulator.cpt "Complete" "[ Update // ${option_update} ]"
+		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 
 	fi
 
@@ -1254,7 +1254,7 @@ then
 
 		intent_utilities
 
-		frobulator.cpt "Complete" "[ Update // ${option_update} ]"
+		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 	fi
 
 	exit
@@ -1292,7 +1292,7 @@ then
 
 		intent_restore
 
-		frobulator.cpt "Complete" "[ Purge // Dextop ]"
+		frobulator.cpt "Complete" "[ Purge${marker_spc}${marker_hnt}${marker_spc}Dextop ]"
 
 		frobulator.inf "Kept" "[ ${PREFIX}/bkp ]"
 	else

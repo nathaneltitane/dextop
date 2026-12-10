@@ -72,7 +72,7 @@ frobulator.script
 
 # version ──────────────────────────────────────────────────────────────────────
 
-version="2026-10-23"
+version="2026-12-10"
 
 # usage ────────────────────────────────────────────────────────────────────────
 
@@ -131,7 +131,7 @@ do
 			echo
 			echo -e "-h, --help           Show [h]elp and usage information."
 			echo
-			echo -e "'${script}'          [ Version // ${version} ]"
+			echo -e "'${script}'          [ Version${marker_spc}${marker_hnt}${marker_spc}${version} ]"
 			echo
 
 			exit
@@ -565,7 +565,7 @@ hostname_container () {
 
 	if [[ ! "${name_host}" =~ ^[A-Za-z0-9]([A-Za-z0-9-]{0,61}[A-Za-z0-9])?$ ]]
 	then
-		frobulator.wrn "Invalid hostname - using default" "[ ${name_host} // ${name_host_default} ]"
+		frobulator.wrn "Invalid hostname - using default" "[ ${name_host}${marker_spc}${marker_hnt}${marker_spc}${name_host_default} ]"
 
 		name_host="${name_host_default}"
 	fi

@@ -72,7 +72,7 @@ frobulator.script
 
 # version ──────────────────────────────────────────────────────────────────────
 
-version="2026-10-23"
+version="2026-12-10"
 
 # usage ────────────────────────────────────────────────────────────────────────
 
@@ -107,7 +107,7 @@ do
 			echo
 			echo -e "-h, --help         Show [h]elp and usage information."
 			echo
-			echo -e "'${script}'        [ Version // ${version} ]"
+			echo -e "'${script}'        [ Version${marker_spc}${marker_hnt}${marker_spc}${version} ]"
 			echo
 
 			exit
@@ -281,7 +281,7 @@ image_select () {
 				unset codename_distribution
 			fi
 
-		frobulator.inf "User selection" "[ ${selection} // ${name_entry} ${version_entry}${codename_entry:+ - '${codename_entry}'} ]"
+		frobulator.inf "User selection" "[ ${selection}${marker_spc}${marker_hnt}${marker_spc}${name_entry} ${version_entry}${codename_entry:+ - '${codename_entry}'} ]"
 
 		export name_distribution="${name_distribution}"
 		export version_distribution="${version_distribution}"
@@ -416,7 +416,7 @@ image_filesystem () {
 
 image_extract () {
 
-	frobulator.wrn "Extracting new deployment" "[ ${file_image} // ${architecture_image} ]"
+	frobulator.wrn "Extracting new deployment" "[ ${file_image}${marker_spc}${marker_hnt}${marker_spc}${architecture_image} ]"
 
 	frobulator.directory "${PREFIX}"/cnt "${name_distribution}"/"${version_distribution}"
 
