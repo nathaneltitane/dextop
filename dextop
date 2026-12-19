@@ -72,7 +72,7 @@ frobulator.script
 
 # version ──────────────────────────────────────────────────────────────────────
 
-version="2026-12-10"
+version="2026-12-18"
 
 # usage ────────────────────────────────────────────────────────────────────────
 
@@ -264,25 +264,14 @@ list_additions=(
 	dextop-additions
 )
 
-list_interface=(
-	i3-configuration
-	i3status-configuration
-	i3-backgrounds
-	i3-confirm
-	i3-directory
-	i3-exit
-	i3-file
-	i3-file-manager
-	i3-launch
-	i3-lookup
-	i3-manual
-	i3-navigation
-	i3-notes
-	i3-processes
-	i3-shortcuts
-	i3-status
-	i3-template
-)
+# interface files come from the terminal repository, listed as the terminal installer lists them
+
+name_repository_interface="nathaneltitane/terminal"
+prefix_interface="i3-"
+name_installer_interface="i3-session-configuration"
+name_configuration_interface="i3-configuration"
+name_function_terminal_interface="bash-function-terminal-default"
+list_interface=()
 
 list_preferences=(
 	termux-colors
@@ -306,7 +295,6 @@ list_home=(
 	.hushlogin
 	.config/gtk-3.0/bookmarks
 	.config/i3/config
-	.config/i3status/config
 	.termux/colors.properties
 	.termux/font.ttf
 	.termux/termux.properties
@@ -778,9 +766,33 @@ intent_backgrounds () {
 
 }
 
+interface_list_resolve () {
+
+	local item_file
+
+	list_interface=()
+
+	# every i3 file of the repository except its installer, plus the terminal function i3-theme reads
+
+	frobulator.repository "${name_repository_interface}" "${prefix_interface}" || return 1
+
+	for item_file in "${frobulator_return[@]}"
+	do
+		if [ "${item_file}" != "${name_installer_interface}" ]
+		then
+			list_interface+=( "${item_file}" )
+		fi
+	done
+
+	list_interface+=( "${name_function_terminal_interface}" )
+
+}
+
 intent_interface () {
 
 	# load interface files
+
+	interface_list_resolve || return 1
 
 	if [[ "${option}" = "update" ]]
 	then
@@ -792,8 +804,7 @@ intent_interface () {
 		then
 			# link configuration files
 
-			frobulator.link "${HOME}"/.local/bin "${HOME}"/.config/i3          i3-configuration          config
-			frobulator.link "${HOME}"/.local/bin "${HOME}"/.config/i3status    i3status-configuration    config
+			frobulator.link "${HOME}"/.local/bin "${HOME}"/.config/i3 "${name_configuration_interface}" config
 		fi
 
 	fi
@@ -806,7 +817,7 @@ intent_preferences () {
 
 	if [[ "${option}" = "update" ]]
 	then
-		intent_update get.dxtp.app "${HOME}"/.local/bin ${list_preferences[@]}
+		intent_update get.trmnl.me "${HOME}"/.local/bin ${list_preferences[@]}
 	else
 		frobulator.download get.trmnl.me "${HOME}"/.local/bin ${list_preferences[@]}
 
@@ -1051,7 +1062,18 @@ intent_purge () {
 		list_items+=("${HOME}/${item}")
 	done
 
-	# component files
+	# component files, interface files from the installed copies when the repository listing is out of reach
+
+	if ! interface_list_resolve
+	then
+		for item in "${HOME}"/.local/bin/"${prefix_interface}"* "${HOME}"/.local/bin/"${name_function_terminal_interface}"
+		do
+			if [ -e "${item}" ]
+			then
+				list_interface+=("${item##*/}")
+			fi
+		done
+	fi
 
 	for item in "${list_additions[@]}" "${list_interface[@]}" "${list_preferences[@]}" "${list_shell[@]}" "${list_utilities[@]}"
 	do
@@ -1185,14 +1207,14 @@ then
 		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 	fi
 
-	if [[ "${option_update}" = [bB][aA][cK][gG][rR][oO][uU][nN][dD] ]]
+	if [[ "${option_update}" = [bB][aA][cC][kK][gG][rR][oO][uU][nN][dD] ]]
 	then
 
 		frobulator.inf "Updating" "[ ${item_update} ]"
 
 		frobulator.fwd "Updating${marker_elp}"
 
-		intent_shell
+		intent_backgrounds
 
 		frobulator.cpt "Complete" "[ Update${marker_spc}${marker_hnt}${marker_spc}${option_update} ]"
 	fi
@@ -1212,7 +1234,7 @@ then
 	if [[ "${option_update}" = [pP][rR][eE][fF][eE][rR][eE][nN][cC][eE][sS] ]]
 	then
 
-		frobulator.inf "Updating" "[ ${utility} ]"
+		frobulator.inf "Updating" "[ ${item_update} ]"
 
 		frobulator.fwd "Updating${marker_elp}"
 
